@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "service_unavailable",
+    "message": "GeoChat AI is temporarily unavailable."
+  },
+  "_http_status": 503
+}

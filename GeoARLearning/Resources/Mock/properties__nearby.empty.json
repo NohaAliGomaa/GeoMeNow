@@ -1,0 +1,14 @@
+{
+  "_endpoint": "GET /properties/nearby",
+  "_http_status": 200,
+  "data": {
+    "properties": [],
+    "map": {
+      "user": {
+        "lat": 40.7065,
+        "lng": -74.0095
+      },
+      "pins": []
+    }
+  }
+}

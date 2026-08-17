@@ -1,0 +1,28 @@
+{
+  "_endpoint": "GET /me/ar-history?cursor=arhist_p2",
+  "_http_status": 200,
+  "data": [
+    {
+      "session_id": "ars_003",
+      "property": {
+        "id": "p_urban_loft",
+        "title": "Urban Loft Space",
+        "thumbnail_url": "https://cdn.geomenow.com/properties/loft/hero.jpg",
+        "price": {
+          "amount": 3200,
+          "currency": "USD",
+          "period": "month"
+        },
+        "ai_match_percent": 84
+      },
+      "started_at": "2026-08-05T10:15:00Z",
+      "duration_seconds": 180
+    }
+  ],
+  "meta": {
+    "next_cursor": null,
+    "has_more": false,
+    "total": 8,
+    "limit": 2
+  }
+}

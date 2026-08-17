@@ -1,0 +1,8 @@
+{
+  "_endpoint": "POST /me/avatar",
+  "_http_status": 200,
+  "data": {
+    "avatar_url": "https://cdn.geomenow.com/avatars/alexandra_new.jpg",
+    "media_id": "m_avatar_001"
+  }
+}

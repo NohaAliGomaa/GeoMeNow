@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "invalid_credentials",
+    "message": "Invalid email or password."
+  },
+  "_http_status": 401
+}

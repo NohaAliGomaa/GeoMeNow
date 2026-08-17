@@ -1,0 +1,23 @@
+{
+  "_endpoint": "POST /auth/oauth/google",
+  "_http_status": 200,
+  "data": {
+    "user": {
+      "id": "u_noha_ali",
+      "full_name": "Noha Ali",
+      "email": "nohagomaa@gmail.com",
+      "avatar_url": "https://cdn.geomenow.com/avatars/alexandra.jpg",
+      "membership": {
+        "tier": "premium",
+        "member_since": "2025-01-12"
+      },
+      "locale": "en-US"
+    },
+    "tokens": {
+      "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.mock_access",
+      "refresh_token": "rt_mock_refresh_token_geomenow",
+      "expires_in": 3600
+    },
+    "is_new_user": true
+  }
+}

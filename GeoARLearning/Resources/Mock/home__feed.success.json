@@ -1,0 +1,37 @@
+{
+  "_endpoint": "GET /home/feed",
+  "_http_status": 200,
+  "data": {
+    "greeting": {
+      "time_of_day": "morning",
+      "display_name": "Noha"
+    },
+    "gps_status": "active",
+    "ar_launch": {
+      "nearby_count": 14,
+      "radius_m": 800,
+      "scan_ready": true
+    },
+    "ai_card": {
+      "headline": "Based on your commute and budget, Downtown waterfront looks like a strong fit.",
+      "badges": [
+        "smart",
+        "live"
+      ],
+      "cta": "find_best_area"
+    },
+    "preference_chips": [
+      {
+        "id": "near_work",
+        "label": "Near Work",
+        "matched": true
+      },
+      {
+        "id": "under_budget",
+        "label": "Under Budget",
+        "matched": true
+      }
+    ],
+    "active_mode": "rent"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "_endpoint": "POST /ai/geochat/sessions/{id}/messages",
+  "_http_status": 202,
+  "data": {
+    "user_message": {
+      "id": "aim_u1",
+      "sender": "user",
+      "text": "I'm looking for a modern penthouse in downtown with a skyline view. Budget around $3.5M.",
+      "created_at": "2026-08-07T10:42:00Z",
+      "links": []
+    },
+    "job_id": "job_ai_991",
+    "status": "analyzing",
+    "analyzing_listings_count": 240
+  }
+}

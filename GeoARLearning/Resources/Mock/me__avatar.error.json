@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "invalid_image",
+    "message": "Image must be JPEG or PNG under 5 MB."
+  },
+  "_http_status": 400
+}

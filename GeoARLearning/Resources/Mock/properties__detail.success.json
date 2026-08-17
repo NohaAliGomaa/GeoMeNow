@@ -1,0 +1,96 @@
+{
+  "_endpoint": "GET /properties/p_riverside_apartment",
+  "_http_status": 200,
+  "data": {
+    "id": "p_riverside_apartment",
+    "title": "Riverside Apartment",
+    "address": "124 Water St, Downtown",
+    "lat": 29.582875,
+    "lng": 31.087646,
+    "distance_m": 210,
+    "price": {
+      "amount": 2400,
+      "currency": "USD",
+      "period": "month"
+    },
+    "beds": 2,
+    "baths": 1,
+    "sqft": 860,
+    "floor": 14,
+    "is_saved": true,
+    "verified": true,
+    "ar_ready": true,
+    "price_vs_avg_percent": -2.4,
+    "description": "Luxury riverside living with Italian cabinetry, oak flooring, and floor-to-ceiling windows overlooking the waterfront.",
+    "description_full_available": true,
+    "amenities": [
+      "gym",
+      "pool",
+      "pet_friendly",
+      "parking",
+      "high_speed_internet"
+    ],
+    "building_amenities": [
+      "fitness_center",
+      "rooftop_pool",
+      "concierge_24_7",
+      "pet_spa",
+      "valet",
+      "lounge_deck"
+    ],
+    "media": {
+      "images": [
+        {
+          "id": "m_riv_1",
+          "url": "https://cdn.geomenow.com/properties/riverside/1.jpg",
+          "label": "Living room",
+          "sort_order": 0
+        },
+        {
+          "id": "m_riv_2",
+          "url": "https://cdn.geomenow.com/properties/riverside/2.jpg",
+          "label": "Kitchen",
+          "sort_order": 1
+        },
+        {
+          "id": "m_riv_3",
+          "url": "https://cdn.geomenow.com/properties/riverside/3.jpg",
+          "label": "Bedroom",
+          "sort_order": 2
+        }
+      ],
+      "image_count": 12,
+      "tour_3d_url": "https://cdn.geomenow.com/tours/riverside",
+      "floor_plan_url": "https://cdn.geomenow.com/floorplans/riverside.pdf"
+    },
+    "ai": {
+      "match_percent": 92,
+      "summary": "Great fit! This apartment matches your preference for waterfront views and is within a 15-min commute to your saved workplace.",
+      "deep_dive": "Morning sunlight exposure aligns with your request for bright living spaces, and the waterfront orientation matches your lifestyle filters.",
+      "metrics": [
+        {
+          "key": "commute",
+          "label": "8 mins to Financial Dist."
+        },
+        {
+          "key": "connectivity",
+          "label": "Fiber optic up to 200mbps"
+        }
+      ]
+    },
+    "agent": {
+      "id": "a_james_hartwell",
+      "name": "James Hartwell",
+      "avatar_url": "https://cdn.geomenow.com/agents/james.jpg",
+      "title": "Senior Listing Agent",
+      "rating": 4.9,
+      "review_count": 128,
+      "verified": true,
+      "online": true
+    },
+    "badges": [
+      "ar_ready",
+      "verified"
+    ]
+  }
+}

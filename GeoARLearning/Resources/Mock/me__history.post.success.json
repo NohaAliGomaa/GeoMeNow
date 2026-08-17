@@ -1,0 +1,5 @@
+{
+  "_endpoint": "POST /me/history",
+  "_http_status": 204,
+  "data": null
+}

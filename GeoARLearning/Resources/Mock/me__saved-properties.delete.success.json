@@ -1,0 +1,5 @@
+{
+  "_endpoint": "DELETE /me/saved-properties/{propertyId}",
+  "_http_status": 204,
+  "data": null
+}

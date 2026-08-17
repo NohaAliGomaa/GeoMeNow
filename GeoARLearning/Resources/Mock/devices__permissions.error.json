@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "validation_error",
+    "message": "device_id is required."
+  },
+  "_http_status": 400
+}

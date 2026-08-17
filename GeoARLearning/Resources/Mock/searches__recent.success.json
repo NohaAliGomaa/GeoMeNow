@@ -1,0 +1,21 @@
+{
+  "_endpoint": "GET /searches/recent",
+  "_http_status": 200,
+  "data": [
+    {
+      "id": "s_recent_1",
+      "query": "Downtown, Marina…",
+      "created_at": "2026-08-07T10:00:00Z"
+    },
+    {
+      "id": "s_recent_2",
+      "query": "Giza",
+      "created_at": "2026-08-06T16:20:00Z"
+    },
+    {
+      "id": "s_recent_3",
+      "query": "Giza waterfront",
+      "created_at": "2026-08-05T09:10:00Z"
+    }
+  ]
+}

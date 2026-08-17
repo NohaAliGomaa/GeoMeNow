@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Message text cannot be empty."
+  },
+  "_http_status": 400
+}

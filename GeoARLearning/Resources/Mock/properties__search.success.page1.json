@@ -1,0 +1,62 @@
+{
+  "_endpoint": "GET /properties/search?q=Giza",
+  "_http_status": 200,
+  "data": [
+    {
+      "id": "p_riverside_apartment",
+      "title": "Riverside Apartment",
+      "address": "124 Water St, Downtown",
+      "lat": 29.582875,
+      "lng": 31.087646,
+      "distance_m": 210,
+      "price": {
+        "amount": 2400,
+        "currency": "USD",
+        "period": "month"
+      },
+      "beds": 2,
+      "baths": 1,
+      "sqft": 860,
+      "floor": 14,
+      "property_type": "apartment",
+      "badges": [
+        "ar_ready",
+        "verified"
+      ],
+      "ai_match_percent": 92,
+      "thumbnail_url": "https://cdn.geomenow.com/properties/riverside/hero.jpg",
+      "is_saved": true
+    },
+    {
+      "id": "p_modern_townhouse",
+      "title": "Modern Townhouse",
+      "address": "88 Maple Ave, Giza",
+      "lat": 29.577044,
+      "lng": 31.088605,
+      "distance_m": 480,
+      "price": {
+        "amount": 4500,
+        "currency": "USD",
+        "period": "month"
+      },
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1420,
+      "property_type": "townhouse",
+      "badges": [
+        "new",
+        "ar_ready"
+      ],
+      "ai_match_percent": 88,
+      "thumbnail_url": "https://cdn.geomenow.com/properties/townhouse/hero.jpg",
+      "is_saved": true
+    }
+  ],
+  "meta": {
+    "total": 3,
+    "next_cursor": "search_p2",
+    "has_more": true,
+    "limit": 2,
+    "sort": "best_match"
+  }
+}

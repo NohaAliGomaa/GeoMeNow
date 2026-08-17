@@ -1,0 +1,37 @@
+{
+  "_endpoint": "GET /properties/search?q=Giza&cursor=search_p2",
+  "_http_status": 200,
+  "data": [
+    {
+      "id": "p_urban_loft",
+      "title": "Urban Loft Space",
+      "address": "210 Industrial Way, Downtown",
+      "lat": 29.582544,
+      "lng": 31.089282,
+      "distance_m": 280,
+      "price": {
+        "amount": 3200,
+        "currency": "USD",
+        "period": "month"
+      },
+      "beds": 1,
+      "baths": 1,
+      "sqft": 980,
+      "property_type": "loft",
+      "badges": [
+        "open_house",
+        "ar_ready"
+      ],
+      "ai_match_percent": 84,
+      "thumbnail_url": "https://cdn.geomenow.com/properties/loft/hero.jpg",
+      "is_saved": false
+    }
+  ],
+  "meta": {
+    "total": 3,
+    "next_cursor": null,
+    "has_more": false,
+    "limit": 2,
+    "sort": "best_match"
+  }
+}

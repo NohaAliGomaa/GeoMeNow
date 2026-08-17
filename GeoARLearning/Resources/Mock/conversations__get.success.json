@@ -1,0 +1,36 @@
+{
+  "_endpoint": "GET /conversations/c_lumina",
+  "_http_status": 200,
+  "data": {
+    "id": "c_lumina",
+    "property": {
+      "id": "p_lumina_tower",
+      "title": "The Lumina Tower",
+      "price_label": "$4.2M",
+      "thumbnail_url": "https://cdn.geomenow.com/properties/lumina/hero.jpg",
+      "address": "1 Skyline Ave, Midtown"
+    },
+    "agent": {
+      "id": "a_sarah_mitchell",
+      "name": "Sarah Mitchell",
+      "avatar_url": "https://cdn.geomenow.com/agents/sarah.jpg",
+      "title": "Verified Agent",
+      "rating": 4.8,
+      "review_count": 86,
+      "verified": true,
+      "online": true
+    },
+    "last_message": {
+      "preview": "I've confirmed your viewing for tomorrow 👍",
+      "sent_at": "2026-08-07T14:58:00Z",
+      "unread_count": 2,
+      "read": false
+    },
+    "status_pill": "viewing_confirmed",
+    "viewing_banner": {
+      "viewing_id": "v_lumina_001",
+      "status_label": "Viewing Confirmed",
+      "can_reschedule": true
+    }
+  }
+}

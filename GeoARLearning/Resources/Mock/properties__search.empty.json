@@ -1,0 +1,11 @@
+{
+  "_endpoint": "GET /properties/search",
+  "_http_status": 200,
+  "data": [],
+  "meta": {
+    "total": 0,
+    "next_cursor": null,
+    "has_more": false,
+    "sort": "best_match"
+  }
+}

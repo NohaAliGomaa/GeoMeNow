@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "not_found",
+    "message": "Legal document not found."
+  },
+  "_http_status": 404
+}

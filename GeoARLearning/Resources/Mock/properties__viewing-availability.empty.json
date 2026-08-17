@@ -1,0 +1,22 @@
+{
+  "_endpoint": "GET /properties/{id}/viewing-availability",
+  "_http_status": 200,
+  "data": {
+    "days": [],
+    "durations_minutes": [
+      30,
+      45,
+      60
+    ],
+    "agent": {
+      "id": "a_james_hartwell",
+      "name": "James Hartwell",
+      "avatar_url": "https://cdn.geomenow.com/agents/james.jpg",
+      "title": "Senior Listing Agent",
+      "rating": 4.9,
+      "review_count": 128,
+      "verified": true,
+      "online": true
+    }
+  }
+}

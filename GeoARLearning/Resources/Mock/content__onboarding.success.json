@@ -1,0 +1,32 @@
+{
+  "_endpoint": "GET /content/onboarding",
+  "_http_status": 200,
+  "data": {
+    "steps": [
+      {
+        "step": 1,
+        "title": "Discover Real Estate Around You.",
+        "body": "Use AR and live GPS to explore nearby listings.",
+        "image_url": null
+      },
+      {
+        "step": 2,
+        "title": "Explore Every Property Type",
+        "body": "Browse residential, commercial and investment properties from one place.",
+        "image_url": null
+      },
+      {
+        "step": 3,
+        "title": "Find Your Perfect Area Faster",
+        "body": "Receive intelligent recommendations based on lifestyle, commute, and budget.",
+        "image_url": null
+      },
+      {
+        "step": 4,
+        "title": "Experience Properties Before You Visit",
+        "body": "Use AR, virtual tours, and interactive floor plans.",
+        "image_url": null
+      }
+    ]
+  }
+}

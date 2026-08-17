@@ -1,0 +1,15 @@
+{
+  "_endpoint": "GET /me",
+  "_http_status": 200,
+  "data": {
+    "id": "u_noha_ali",
+    "full_name": "Noha Ali",
+    "email": "nohagomaa@gmail.com",
+    "avatar_url": "https://cdn.geomenow.com/avatars/alexandra.jpg",
+    "membership": {
+      "tier": "premium",
+      "member_since": "2025-01-12"
+    },
+    "locale": "en-US"
+  }
+}

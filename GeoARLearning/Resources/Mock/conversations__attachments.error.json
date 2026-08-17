@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Unsupported file type."
+  },
+  "_http_status": 400
+}

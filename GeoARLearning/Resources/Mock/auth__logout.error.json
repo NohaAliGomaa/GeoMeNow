@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "unauthorized",
+    "message": "Missing or invalid access token."
+  },
+  "_http_status": 401
+}

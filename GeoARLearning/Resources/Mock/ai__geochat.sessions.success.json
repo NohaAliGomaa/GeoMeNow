@@ -1,0 +1,7 @@
+{
+  "_endpoint": "POST /ai/geochat/sessions",
+  "_http_status": 201,
+  "data": {
+    "session_id": "ais_78421"
+  }
+}

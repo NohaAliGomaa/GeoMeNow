@@ -1,0 +1,14 @@
+{
+  "_endpoint": "GET /ar/properties/{id}/eligibility",
+  "_http_status": 200,
+  "data": {
+    "eligible": true,
+    "reason": "eligible",
+    "distance_m": 80,
+    "activation_radius_m": 50,
+    "property": {
+      "id": "p_riverside_apartment",
+      "title": "Riverside Apartment"
+    }
+  }
+}

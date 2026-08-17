@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "terms_required",
+    "message": "You must agree to the Terms & Privacy Policy."
+  },
+  "_http_status": 400
+}

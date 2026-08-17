@@ -1,0 +1,125 @@
+{
+  "info": {
+    "name": "GeoMeNow Mock API",
+    "description": "Import into Postman. Start the mock with `cd MockServer && npm start`. Base URL http://localhost:8080",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" },
+    { "key": "propertyId", "value": "p_riverside_apartment" },
+    { "key": "conversationId", "value": "c_lumina" },
+    { "key": "viewingId", "value": "v_marina_001" }
+  ],
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identifier\": \"nohagomaa@gmail.com\",\n  \"password\": \"test@123\"\n}"
+            },
+            "url": "{{baseUrl}}/auth/login"
+          }
+        },
+        {
+          "name": "Login (error)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identifier\": \"nohagomaa@gmail.com\",\n  \"password\": \"wrong\"\n}"
+            },
+            "url": "{{baseUrl}}/auth/login?scenario=error"
+          }
+        },
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/auth/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Noha Ali\",\n  \"email\": \"nohagomaa@gmail.com\",\n  \"password\": \"test@123\"\n}"
+            }
+          }
+        },
+        { "name": "OAuth Apple", "request": { "method": "POST", "url": "{{baseUrl}}/auth/oauth/apple" } },
+        { "name": "Refresh token", "request": { "method": "POST", "url": "{{baseUrl}}/auth/token/refresh" } },
+        { "name": "Logout", "request": { "method": "POST", "url": "{{baseUrl}}/auth/logout" } }
+      ]
+    },
+    {
+      "name": "Home & Properties",
+      "item": [
+        { "name": "Home feed", "request": { "method": "GET", "url": "{{baseUrl}}/home/feed" } },
+        { "name": "Nearby", "request": { "method": "GET", "url": "{{baseUrl}}/properties/nearby" } },
+        { "name": "Search", "request": { "method": "GET", "url": "{{baseUrl}}/properties/search?q=Giza" } },
+        { "name": "Search empty", "request": { "method": "GET", "url": "{{baseUrl}}/properties/search?scenario=empty" } },
+        { "name": "Property detail", "request": { "method": "GET", "url": "{{baseUrl}}/properties/{{propertyId}}" } },
+        { "name": "Viewing availability", "request": { "method": "GET", "url": "{{baseUrl}}/properties/{{propertyId}}/viewing-availability" } }
+      ]
+    },
+    {
+      "name": "Me",
+      "item": [
+        { "name": "Current user", "request": { "method": "GET", "url": "{{baseUrl}}/me" } },
+        { "name": "Preferences", "request": { "method": "GET", "url": "{{baseUrl}}/me/preferences" } },
+        { "name": "Saved properties", "request": { "method": "GET", "url": "{{baseUrl}}/me/saved-properties" } },
+        { "name": "Save property", "request": { "method": "PUT", "url": "{{baseUrl}}/me/saved-properties/{{propertyId}}" } },
+        { "name": "Unsave property", "request": { "method": "DELETE", "url": "{{baseUrl}}/me/saved-properties/{{propertyId}}" } }
+      ]
+    },
+    {
+      "name": "Viewings",
+      "item": [
+        { "name": "Upcoming", "request": { "method": "GET", "url": "{{baseUrl}}/viewings/upcoming" } },
+        {
+          "name": "Create viewing",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/viewings",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"property_id\": \"p_riverside_apartment\",\n  \"slot_start\": \"2026-07-22T10:00:00+04:00\",\n  \"duration_minutes\": 45,\n  \"type\": \"in_person\",\n  \"note\": \"Please show parking and amenities.\"\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "AR & Routing",
+      "item": [
+        { "name": "AR overlays", "request": { "method": "GET", "url": "{{baseUrl}}/ar/properties" } },
+        { "name": "Eligibility", "request": { "method": "GET", "url": "{{baseUrl}}/ar/properties/{{propertyId}}/eligibility" } },
+        {
+          "name": "Directions",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/routing/directions",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"origin\": { \"latitude\": 29.58, \"longitude\": 31.09 },\n  \"destination\": { \"latitude\": 29.582875, \"longitude\": 31.087646 },\n  \"mode\": \"walk\"\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Messages & AI",
+      "item": [
+        { "name": "Conversations", "request": { "method": "GET", "url": "{{baseUrl}}/conversations" } },
+        { "name": "Messages", "request": { "method": "GET", "url": "{{baseUrl}}/conversations/{{conversationId}}/messages" } },
+        { "name": "GeoChat messages", "request": { "method": "GET", "url": "{{baseUrl}}/ai/geochat/sessions/gc_1/messages" } }
+      ]
+    }
+  ]
+}

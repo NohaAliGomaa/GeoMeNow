@@ -1,0 +1,63 @@
+{
+  "_endpoint": "GET /conversations",
+  "_http_status": 200,
+  "data": [
+    {
+      "id": "c_lumina",
+      "property": {
+        "id": "p_lumina_tower",
+        "title": "The Lumina Tower",
+        "price_label": "$4.2M",
+        "thumbnail_url": "https://cdn.geomenow.com/properties/lumina/hero.jpg"
+      },
+      "agent": {
+        "id": "a_sarah_mitchell",
+        "name": "Sarah Mitchell",
+        "avatar_url": "https://cdn.geomenow.com/agents/sarah.jpg",
+        "title": "Verified Agent",
+        "rating": 4.8,
+        "review_count": 86,
+        "verified": true,
+        "online": true
+      },
+      "last_message": {
+        "preview": "I've confirmed your viewing for tomorrow 👍",
+        "sent_at": "2026-08-07T14:58:00Z",
+        "unread_count": 2,
+        "read": false
+      },
+      "status_pill": "viewing_confirmed"
+    },
+    {
+      "id": "c_riverside",
+      "property": {
+        "id": "p_riverside_apartment",
+        "title": "Riverside Apartment",
+        "price_label": "$2,400/mo",
+        "thumbnail_url": "https://cdn.geomenow.com/properties/riverside/hero.jpg"
+      },
+      "agent": {
+        "id": "a_james_hartwell",
+        "name": "James Hartwell",
+        "avatar_url": "https://cdn.geomenow.com/agents/james.jpg",
+        "title": "Senior Listing Agent",
+        "rating": 4.9,
+        "review_count": 128,
+        "verified": true,
+        "online": true
+      },
+      "last_message": {
+        "preview": "AR tour package is ready whenever you are.",
+        "sent_at": "2026-08-07T13:40:00Z",
+        "unread_count": 1,
+        "read": false
+      },
+      "status_pill": "ar_tour_ready"
+    }
+  ],
+  "meta": {
+    "next_cursor": "conv_p2",
+    "has_more": true,
+    "limit": 2
+  }
+}

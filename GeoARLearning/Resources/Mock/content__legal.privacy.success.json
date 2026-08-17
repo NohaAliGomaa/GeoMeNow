@@ -1,0 +1,9 @@
+{
+  "_endpoint": "GET /content/legal/privacy",
+  "_http_status": 200,
+  "data": {
+    "title": "Privacy Policy",
+    "html": "<h1>Privacy</h1><p>AR processing is done on-device. Scan data never leaves your device…</p>",
+    "doc": "privacy"
+  }
+}

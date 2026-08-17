@@ -1,0 +1,11 @@
+{
+  "_endpoint": "POST /auth/token/refresh",
+  "_http_status": 200,
+  "data": {
+    "tokens": {
+      "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.mock_access",
+      "refresh_token": "rt_mock_refresh_token_geomenow",
+      "expires_in": 3600
+    }
+  }
+}

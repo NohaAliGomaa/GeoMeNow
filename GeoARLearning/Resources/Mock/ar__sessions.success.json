@@ -1,0 +1,9 @@
+{
+  "_endpoint": "POST /ar/sessions",
+  "_http_status": 201,
+  "data": {
+    "session_id": "ars_live_7842",
+    "expires_at": "2026-08-07T16:30:00Z",
+    "mode": "discovery"
+  }
+}

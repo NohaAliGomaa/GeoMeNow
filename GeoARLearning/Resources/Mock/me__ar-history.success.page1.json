@@ -1,0 +1,43 @@
+{
+  "_endpoint": "GET /me/ar-history",
+  "_http_status": 200,
+  "data": [
+    {
+      "session_id": "ars_001",
+      "property": {
+        "id": "p_marina_tower",
+        "title": "Marina Tower",
+        "thumbnail_url": "https://cdn.geomenow.com/properties/marina/hero.jpg",
+        "price": {
+          "amount": 2850000,
+          "currency": "AED"
+        },
+        "ai_match_percent": 94
+      },
+      "started_at": "2026-08-07T13:00:00Z",
+      "duration_seconds": 420
+    },
+    {
+      "session_id": "ars_002",
+      "property": {
+        "id": "p_riverside_apartment",
+        "title": "Riverside Apartment",
+        "thumbnail_url": "https://cdn.geomenow.com/properties/riverside/hero.jpg",
+        "price": {
+          "amount": 2400,
+          "currency": "USD",
+          "period": "month"
+        },
+        "ai_match_percent": 92
+      },
+      "started_at": "2026-08-06T17:30:00Z",
+      "duration_seconds": 310
+    }
+  ],
+  "meta": {
+    "next_cursor": "arhist_p2",
+    "has_more": true,
+    "total": 8,
+    "limit": 2
+  }
+}

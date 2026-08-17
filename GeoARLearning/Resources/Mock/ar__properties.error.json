@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "session_expired",
+    "message": "AR session expired. Start a new session."
+  },
+  "_http_status": 422
+}

@@ -1,0 +1,552 @@
+openapi: 3.0.3
+info:
+  title: GeoMeNow Mock API
+  version: 1.0.0
+  description: Local mock API contract used by the native mobile applications.
+servers:
+  - url: http://localhost:8080
+paths:
+  "/agents/a_james_hartwell":
+    get:
+      summary: "GET /agents/a_james_hartwell"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/ai/geochat/sessions":
+    post:
+      summary: "POST /ai/geochat/sessions"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/ai/geochat/sessions/{id}/actions":
+    post:
+      summary: "POST /ai/geochat/sessions/{id}/actions"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/ai/geochat/sessions/{id}/messages":
+    get:
+      summary: "GET /ai/geochat/sessions/{id}/messages"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+    post:
+      summary: "POST /ai/geochat/sessions/{id}/messages"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/ai/geochat/summary":
+    get:
+      summary: "GET /ai/geochat/summary"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/ai/suggestions/viewing-notes":
+    post:
+      summary: "POST /ai/suggestions/viewing-notes"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/ar/properties":
+    get:
+      summary: "GET /ar/properties"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/ar/properties/p_marina_tower/eligibility":
+    get:
+      summary: "GET /ar/properties/p_marina_tower/eligibility"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/ar/properties/{id}/eligibility":
+    get:
+      summary: "GET /ar/properties/{id}/eligibility"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/ar/readiness":
+    get:
+      summary: "GET /ar/readiness"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/ar/sessions":
+    post:
+      summary: "POST /ar/sessions"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/ar/vps/scans":
+    post:
+      summary: "POST /ar/vps/scans"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/auth/login":
+    post:
+      summary: "POST /auth/login"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/auth/logout":
+    post:
+      summary: "POST /auth/logout"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/auth/oauth/apple":
+    post:
+      summary: "POST /auth/oauth/apple"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/auth/oauth/google":
+    post:
+      summary: "POST /auth/oauth/google"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/auth/password/forgot":
+    post:
+      summary: "POST /auth/password/forgot"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/auth/password/reset":
+    post:
+      summary: "POST /auth/password/reset"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/auth/register":
+    post:
+      summary: "POST /auth/register"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/auth/token/refresh":
+    post:
+      summary: "POST /auth/token/refresh"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/content/faqs":
+    get:
+      summary: "GET /content/faqs"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/content/legal/privacy":
+    get:
+      summary: "GET /content/legal/privacy"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/content/legal/terms":
+    get:
+      summary: "GET /content/legal/terms"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/content/onboarding":
+    get:
+      summary: "GET /content/onboarding"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/conversations":
+    get:
+      summary: "GET /conversations?cursor=conv_p2"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+    post:
+      summary: "POST /conversations"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/conversations/c_lumina":
+    get:
+      summary: "GET /conversations/c_lumina"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/conversations/c_lumina/messages":
+    get:
+      summary: "GET /conversations/c_lumina/messages?cursor=msg_p2"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/conversations/{id}/attachments":
+    post:
+      summary: "POST /conversations/{id}/attachments"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/conversations/{id}/messages":
+    get:
+      summary: "GET /conversations/{id}/messages"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+    post:
+      summary: "POST /conversations/{id}/messages"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/conversations/{id}/read":
+    post:
+      summary: "POST /conversations/{id}/read"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/devices/permissions":
+    post:
+      summary: "POST /devices/permissions"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/home/feed":
+    get:
+      summary: "GET /home/feed"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/me":
+    get:
+      summary: "GET /me"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+    patch:
+      summary: "PATCH /me"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/me/ar-history":
+    get:
+      summary: "GET /me/ar-history?cursor=arhist_p2"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/me/avatar":
+    post:
+      summary: "POST /me/avatar"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/me/history":
+    get:
+      summary: "GET /me/history?cursor=hist_cursor_page2"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+    post:
+      summary: "POST /me/history"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/me/preferences":
+    get:
+      summary: "GET /me/preferences"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+    put:
+      summary: "PUT /me/preferences"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/me/saved-properties":
+    get:
+      summary: "GET /me/saved-properties?cursor=saved_p2"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/me/saved-properties/{propertyId}":
+    delete:
+      summary: "DELETE /me/saved-properties/{propertyId}"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+    put:
+      summary: "PUT /me/saved-properties/{propertyId}"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/notifications":
+    get:
+      summary: "GET /notifications?cursor=notif_p2"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/properties/match-count":
+    get:
+      summary: "GET /properties/match-count"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/properties/nearby":
+    get:
+      summary: "GET /properties/nearby"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/properties/p_marina_tower/viewing-availability":
+    get:
+      summary: "GET /properties/p_marina_tower/viewing-availability"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/properties/p_riverside_apartment":
+    get:
+      summary: "GET /properties/p_riverside_apartment"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/properties/p_riverside_apartment/preview":
+    get:
+      summary: "GET /properties/p_riverside_apartment/preview"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/properties/search":
+    get:
+      summary: "GET /properties/search?q=Giza&cursor=search_p2"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/properties/{id}/nearby-pois":
+    get:
+      summary: "GET /properties/{id}/nearby-pois"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/properties/{id}/related":
+    get:
+      summary: "GET /properties/{id}/related?cursor=rel_p2"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/properties/{id}/share-link":
+    post:
+      summary: "POST /properties/{id}/share-link"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/properties/{id}/viewing-availability":
+    get:
+      summary: "GET /properties/{id}/viewing-availability"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/routing/directions":
+    post:
+      summary: "POST /routing/directions"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/routing/estimate":
+    get:
+      summary: "GET /routing/estimate"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/searches/recent":
+    get:
+      summary: "GET /searches/recent"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/searches/saved":
+    get:
+      summary: "GET /searches/saved"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+    post:
+      summary: "POST /searches/saved"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/searches/saved/{searchId}":
+    delete:
+      summary: "DELETE /searches/saved/{searchId}"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/support/tickets":
+    post:
+      summary: "POST /support/tickets"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/viewings":
+    post:
+      summary: "POST /viewings"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/viewings/upcoming":
+    get:
+      summary: "GET /viewings/upcoming"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/viewings/v_marina_001":
+    get:
+      summary: "GET /viewings/v_marina_001"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/viewings/{id}/cancel":
+    post:
+      summary: "POST /viewings/{id}/cancel"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response
+  "/viewings/{id}/reschedule":
+    post:
+      summary: "POST /viewings/{id}/reschedule"
+      responses:
+        '200':
+          description: Mock success response
+        '400':
+          description: Mock error response

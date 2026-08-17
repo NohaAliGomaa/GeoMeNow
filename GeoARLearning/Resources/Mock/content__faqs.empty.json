@@ -1,0 +1,5 @@
+{
+  "_endpoint": "GET /content/faqs",
+  "_http_status": 200,
+  "data": []
+}

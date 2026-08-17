@@ -1,0 +1,392 @@
+[
+  {
+    "method": "DELETE",
+    "path": "/me/saved-properties/{propertyId}",
+    "fixture": "me/saved-properties.delete.success"
+  },
+  {
+    "method": "DELETE",
+    "path": "/searches/saved/{searchId}",
+    "fixture": "searches/saved.delete.success"
+  },
+  {
+    "method": "GET",
+    "path": "/agents/a_james_hartwell",
+    "fixture": "agents/get.success"
+  },
+  {
+    "method": "GET",
+    "path": "/ai/geochat/sessions/{id}/messages",
+    "fixture": "ai/geochat.messages.get.success"
+  },
+  {
+    "method": "GET",
+    "path": "/ai/geochat/summary",
+    "fixture": "ai/geochat.summary.success"
+  },
+  {
+    "method": "GET",
+    "path": "/ar/properties",
+    "fixture": "ar/properties.empty"
+  },
+  {
+    "method": "GET",
+    "path": "/ar/properties/p_marina_tower/eligibility",
+    "fixture": "ar/eligibility.success.out_of_range"
+  },
+  {
+    "method": "GET",
+    "path": "/ar/properties/{id}/eligibility",
+    "fixture": "ar/eligibility.success.in_range"
+  },
+  {
+    "method": "GET",
+    "path": "/ar/readiness",
+    "fixture": "ar/readiness.success"
+  },
+  {
+    "method": "GET",
+    "path": "/content/faqs",
+    "fixture": "content/faqs.success"
+  },
+  {
+    "method": "GET",
+    "path": "/content/legal/privacy",
+    "fixture": "content/legal.privacy.success"
+  },
+  {
+    "method": "GET",
+    "path": "/content/legal/terms",
+    "fixture": "content/legal.terms.success"
+  },
+  {
+    "method": "GET",
+    "path": "/content/onboarding",
+    "fixture": "content/onboarding.success"
+  },
+  {
+    "method": "GET",
+    "path": "/conversations",
+    "fixture": "conversations/list.success.page1"
+  },
+  {
+    "method": "GET",
+    "path": "/conversations/c_lumina",
+    "fixture": "conversations/get.success"
+  },
+  {
+    "method": "GET",
+    "path": "/conversations/c_lumina/messages",
+    "fixture": "conversations/messages.success.page1"
+  },
+  {
+    "method": "GET",
+    "path": "/conversations/c_lumina/messages?cursor=msg_p2",
+    "fixture": "conversations/messages.success.page2"
+  },
+  {
+    "method": "GET",
+    "path": "/conversations/{id}/messages",
+    "fixture": "conversations/messages.empty"
+  },
+  {
+    "method": "GET",
+    "path": "/conversations?cursor=conv_p2",
+    "fixture": "conversations/list.success.page2"
+  },
+  {
+    "method": "GET",
+    "path": "/home/feed",
+    "fixture": "home/feed.success"
+  },
+  {
+    "method": "GET",
+    "path": "/me",
+    "fixture": "me/get.success"
+  },
+  {
+    "method": "GET",
+    "path": "/me/ar-history",
+    "fixture": "me/ar-history.success.page1"
+  },
+  {
+    "method": "GET",
+    "path": "/me/ar-history?cursor=arhist_p2",
+    "fixture": "me/ar-history.success.page2"
+  },
+  {
+    "method": "GET",
+    "path": "/me/history",
+    "fixture": "me/history.success.page1"
+  },
+  {
+    "method": "GET",
+    "path": "/me/history?cursor=hist_cursor_page2",
+    "fixture": "me/history.success.page2"
+  },
+  {
+    "method": "GET",
+    "path": "/me/preferences",
+    "fixture": "me/preferences.empty"
+  },
+  {
+    "method": "GET",
+    "path": "/me/saved-properties",
+    "fixture": "me/saved-properties.success.page1"
+  },
+  {
+    "method": "GET",
+    "path": "/me/saved-properties?cursor=saved_p2",
+    "fixture": "me/saved-properties.success.page2"
+  },
+  {
+    "method": "GET",
+    "path": "/notifications",
+    "fixture": "notifications/list.success.page1"
+  },
+  {
+    "method": "GET",
+    "path": "/notifications?cursor=notif_p2",
+    "fixture": "notifications/list.success.page2"
+  },
+  {
+    "method": "GET",
+    "path": "/properties/match-count",
+    "fixture": "properties/match-count.empty"
+  },
+  {
+    "method": "GET",
+    "path": "/properties/nearby",
+    "fixture": "properties/nearby.empty"
+  },
+  {
+    "method": "GET",
+    "path": "/properties/p_marina_tower/viewing-availability",
+    "fixture": "properties/viewing-availability.success"
+  },
+  {
+    "method": "GET",
+    "path": "/properties/p_riverside_apartment",
+    "fixture": "properties/detail.success"
+  },
+  {
+    "method": "GET",
+    "path": "/properties/p_riverside_apartment/preview",
+    "fixture": "properties/preview.success"
+  },
+  {
+    "method": "GET",
+    "path": "/properties/search",
+    "fixture": "properties/search.empty"
+  },
+  {
+    "method": "GET",
+    "path": "/properties/search?q=Giza",
+    "fixture": "properties/search.success.page1"
+  },
+  {
+    "method": "GET",
+    "path": "/properties/search?q=Giza&cursor=search_p2",
+    "fixture": "properties/search.success.page2"
+  },
+  {
+    "method": "GET",
+    "path": "/properties/{id}/nearby-pois",
+    "fixture": "properties/nearby-pois.empty"
+  },
+  {
+    "method": "GET",
+    "path": "/properties/{id}/related",
+    "fixture": "properties/related.empty"
+  },
+  {
+    "method": "GET",
+    "path": "/properties/{id}/related?cursor=rel_p2",
+    "fixture": "properties/related.success.page2"
+  },
+  {
+    "method": "GET",
+    "path": "/properties/{id}/viewing-availability",
+    "fixture": "properties/viewing-availability.empty"
+  },
+  {
+    "method": "GET",
+    "path": "/routing/estimate",
+    "fixture": "routing/estimate.success"
+  },
+  {
+    "method": "GET",
+    "path": "/searches/recent",
+    "fixture": "searches/recent.success"
+  },
+  {
+    "method": "GET",
+    "path": "/searches/saved",
+    "fixture": "searches/saved.empty"
+  },
+  {
+    "method": "GET",
+    "path": "/viewings/upcoming",
+    "fixture": "viewings/upcoming.empty"
+  },
+  {
+    "method": "GET",
+    "path": "/viewings/v_marina_001",
+    "fixture": "viewings/get.success"
+  },
+  {
+    "method": "PATCH",
+    "path": "/me",
+    "fixture": "me/patch.success"
+  },
+  {
+    "method": "POST",
+    "path": "/ai/geochat/sessions",
+    "fixture": "ai/geochat.sessions.success"
+  },
+  {
+    "method": "POST",
+    "path": "/ai/geochat/sessions/{id}/actions",
+    "fixture": "ai/geochat.actions.success"
+  },
+  {
+    "method": "POST",
+    "path": "/ai/geochat/sessions/{id}/messages",
+    "fixture": "ai/geochat.messages.post.success"
+  },
+  {
+    "method": "POST",
+    "path": "/ai/suggestions/viewing-notes",
+    "fixture": "ai/suggestions.viewing-notes.success"
+  },
+  {
+    "method": "POST",
+    "path": "/ar/sessions",
+    "fixture": "ar/sessions.success"
+  },
+  {
+    "method": "POST",
+    "path": "/ar/vps/scans",
+    "fixture": "ar/vps.scans.success.complete"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/login",
+    "fixture": "auth/login.success"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/logout",
+    "fixture": "auth/logout.success"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/oauth/apple",
+    "fixture": "auth/oauth.apple.success"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/oauth/google",
+    "fixture": "auth/oauth.google.success"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/password/forgot",
+    "fixture": "auth/password.forgot.success"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/password/reset",
+    "fixture": "auth/password.reset.success"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/register",
+    "fixture": "auth/register.success"
+  },
+  {
+    "method": "POST",
+    "path": "/auth/token/refresh",
+    "fixture": "auth/token.refresh.success"
+  },
+  {
+    "method": "POST",
+    "path": "/conversations",
+    "fixture": "conversations/create.success"
+  },
+  {
+    "method": "POST",
+    "path": "/conversations/{id}/attachments",
+    "fixture": "conversations/attachments.success"
+  },
+  {
+    "method": "POST",
+    "path": "/conversations/{id}/messages",
+    "fixture": "conversations/messages.post.success"
+  },
+  {
+    "method": "POST",
+    "path": "/conversations/{id}/read",
+    "fixture": "conversations/read.success"
+  },
+  {
+    "method": "POST",
+    "path": "/devices/permissions",
+    "fixture": "devices/permissions.success"
+  },
+  {
+    "method": "POST",
+    "path": "/me/avatar",
+    "fixture": "me/avatar.success"
+  },
+  {
+    "method": "POST",
+    "path": "/me/history",
+    "fixture": "me/history.post.success"
+  },
+  {
+    "method": "POST",
+    "path": "/properties/{id}/share-link",
+    "fixture": "properties/share-link.success"
+  },
+  {
+    "method": "POST",
+    "path": "/routing/directions",
+    "fixture": "routing/directions.success"
+  },
+  {
+    "method": "POST",
+    "path": "/searches/saved",
+    "fixture": "searches/saved.post.success"
+  },
+  {
+    "method": "POST",
+    "path": "/support/tickets",
+    "fixture": "support/tickets.success"
+  },
+  {
+    "method": "POST",
+    "path": "/viewings",
+    "fixture": "viewings/create.success"
+  },
+  {
+    "method": "POST",
+    "path": "/viewings/{id}/cancel",
+    "fixture": "viewings/cancel.success"
+  },
+  {
+    "method": "POST",
+    "path": "/viewings/{id}/reschedule",
+    "fixture": "viewings/reschedule.success"
+  },
+  {
+    "method": "PUT",
+    "path": "/me/preferences",
+    "fixture": "me/preferences.put.success"
+  },
+  {
+    "method": "PUT",
+    "path": "/me/saved-properties/{propertyId}",
+    "fixture": "me/saved-properties.put.success"
+  }
+]

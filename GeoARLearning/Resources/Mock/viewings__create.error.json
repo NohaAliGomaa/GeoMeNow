@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "business_rule",
+    "message": "Duration must be 30, 45, or 60 minutes."
+  },
+  "_http_status": 422
+}

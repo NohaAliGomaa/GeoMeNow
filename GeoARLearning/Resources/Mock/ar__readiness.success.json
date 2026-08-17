@@ -1,0 +1,28 @@
+{
+  "_endpoint": "GET /ar/readiness",
+  "_http_status": 200,
+  "data": {
+    "camera": {
+      "ok": true,
+      "detail": "Live feed · 4K"
+    },
+    "gps": {
+      "ok": true,
+      "detail": "Signal lock · high accuracy"
+    },
+    "vps": {
+      "ok": true,
+      "detail": "3D map · precision"
+    },
+    "ar_engine": {
+      "ok": true,
+      "detail": "Calibrated · surface lock"
+    },
+    "street_view": {
+      "ok": true,
+      "detail": "Data available"
+    },
+    "all_systems_go": true,
+    "precision_cm": 2
+  }
+}

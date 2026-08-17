@@ -1,0 +1,9 @@
+{
+  "_endpoint": "GET /conversations/{id}/messages",
+  "_http_status": 200,
+  "data": [],
+  "meta": {
+    "next_cursor": null,
+    "has_more": false
+  }
+}

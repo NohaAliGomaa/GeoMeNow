@@ -1,0 +1,8 @@
+{
+  "_endpoint": "POST /support/tickets",
+  "_http_status": 201,
+  "data": {
+    "ticket_id": "t_88421",
+    "avg_response_hint": "under 2 hours"
+  }
+}

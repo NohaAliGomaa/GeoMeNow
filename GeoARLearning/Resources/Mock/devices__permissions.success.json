@@ -1,0 +1,5 @@
+{
+  "_endpoint": "POST /devices/permissions",
+  "_http_status": 204,
+  "data": null
+}

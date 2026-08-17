@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "slot_unavailable",
+    "message": "That time slot is no longer available."
+  },
+  "_http_status": 409
+}

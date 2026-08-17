@@ -1,0 +1,12 @@
+{
+  "_endpoint": "GET /me/preferences",
+  "_http_status": 200,
+  "data": {
+    "transaction_modes": [],
+    "budget": null,
+    "preferred_areas": [],
+    "property_types": [],
+    "beds_min": null,
+    "baths_min": null
+  }
+}

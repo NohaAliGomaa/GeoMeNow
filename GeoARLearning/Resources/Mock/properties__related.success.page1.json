@@ -1,0 +1,57 @@
+{
+  "_endpoint": "GET /properties/{id}/related",
+  "_http_status": 200,
+  "data": [
+    {
+      "id": "p_harbour_suites",
+      "title": "Harbour Suites",
+      "address": "90 Pier Rd",
+      "lat": 29.583354,
+      "lng": 31.083797,
+      "distance_m": 390,
+      "price": {
+        "amount": 3100,
+        "currency": "USD",
+        "period": "month"
+      },
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1100,
+      "property_type": "apartment",
+      "badges": [
+        "ar_ready"
+      ],
+      "ai_match_percent": 89,
+      "thumbnail_url": "https://cdn.geomenow.com/properties/harbour/hero.jpg",
+      "is_saved": false
+    },
+    {
+      "id": "p_maple_street_condo",
+      "title": "Maple Street Condo",
+      "address": "45 Maple St",
+      "lat": 29.580116,
+      "lng": 31.090023,
+      "distance_m": 320,
+      "price": {
+        "amount": 2100,
+        "currency": "USD",
+        "period": "month"
+      },
+      "beds": 2,
+      "baths": 1,
+      "sqft": 780,
+      "property_type": "condo",
+      "badges": [
+        "ar_ready"
+      ],
+      "ai_match_percent": 86,
+      "thumbnail_url": "https://cdn.geomenow.com/properties/maple/hero.jpg",
+      "is_saved": false
+    }
+  ],
+  "meta": {
+    "next_cursor": "rel_p2",
+    "has_more": true,
+    "limit": 2
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "_endpoint": "GET /me/history",
+  "_http_status": 200,
+  "data": [
+    {
+      "property_id": "p_marina_tower",
+      "title": "Marina Tower",
+      "price": {
+        "amount": 3750,
+        "currency": "USD",
+        "period": "month"
+      },
+      "thumbnail_url": "https://cdn.geomenow.com/properties/marina/hero.jpg",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1450,
+      "viewed_in_ar": true,
+      "viewed_at": "2026-08-07T13:00:00Z"
+    },
+    {
+      "property_id": "p_riverside_apartment",
+      "title": "Riverside Apartment",
+      "price": {
+        "amount": 2400,
+        "currency": "USD",
+        "period": "month"
+      },
+      "thumbnail_url": "https://cdn.geomenow.com/properties/riverside/hero.jpg",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 860,
+      "viewed_in_ar": true,
+      "viewed_at": "2026-08-07T11:00:00Z"
+    }
+  ],
+  "meta": {
+    "next_cursor": "hist_cursor_page2",
+    "has_more": true,
+    "total": 3,
+    "limit": 2
+  }
+}

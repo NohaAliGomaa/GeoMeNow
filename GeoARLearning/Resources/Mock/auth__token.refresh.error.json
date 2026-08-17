@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "invalid_refresh_token",
+    "message": "Refresh token is invalid or expired."
+  },
+  "_http_status": 401
+}

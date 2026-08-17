@@ -1,0 +1,14 @@
+{
+  "_endpoint": "GET /ar/properties/p_marina_tower/eligibility",
+  "_http_status": 200,
+  "data": {
+    "eligible": false,
+    "reason": "outside_range",
+    "distance_m": 2400,
+    "activation_radius_m": 50,
+    "property": {
+      "id": "p_marina_tower",
+      "title": "Marina Tower, Penthouse Fl 42"
+    }
+  }
+}

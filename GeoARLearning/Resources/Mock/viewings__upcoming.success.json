@@ -1,0 +1,87 @@
+{
+  "_endpoint": "GET /viewings/upcoming",
+  "_http_status": 200,
+  "data": [
+    {
+      "appointment": {
+        "id": "v_up_1",
+        "property_id": "p_marina_tower",
+        "property": {
+          "id": "p_marina_tower",
+          "title": "Marina Tower",
+          "address": "450 Harbor Blvd, Dubai Marina",
+          "price": {
+            "amount": 2850000,
+            "currency": "AED"
+          },
+          "beds": 3,
+          "baths": 4,
+          "sqft": 1842,
+          "thumbnail_url": "https://cdn.geomenow.com/properties/marina/hero.jpg",
+          "badges": [
+            "verified",
+            "ar_ready"
+          ]
+        },
+        "slot_start": "2026-07-22T10:00:00+04:00",
+        "duration_minutes": 45,
+        "type": "in_person",
+        "status": "confirmed",
+        "note": "Please show parking and amenities.",
+        "agent": {
+          "id": "a_james_hartwell",
+          "name": "James Hartwell",
+          "avatar_url": "https://cdn.geomenow.com/agents/james.jpg",
+          "title": "Senior Listing Agent",
+          "rating": 4.9,
+          "review_count": 128,
+          "verified": true,
+          "online": true
+        },
+        "agent_notified": true,
+        "cancellation_policy": "Free cancellation up to 24 hours before the visit."
+      },
+      "image_url": "https://cdn.geomenow.com/properties/marina/hero.jpg",
+      "status_label": "Confirmed"
+    },
+    {
+      "appointment": {
+        "id": "v_up_2",
+        "property_id": "p_riverside_apartment",
+        "property": {
+          "id": "p_riverside_apartment",
+          "title": "Riverside Apartment",
+          "address": "124 Water St, Downtown",
+          "price": {
+            "amount": 2400,
+            "currency": "USD",
+            "period": "month"
+          },
+          "thumbnail_url": "https://cdn.geomenow.com/properties/riverside/hero.jpg",
+          "beds": 2,
+          "baths": 1,
+          "sqft": 860
+        },
+        "slot_start": "2026-07-24T16:00:00-04:00",
+        "duration_minutes": 45,
+        "type": "in_person",
+        "status": "pending",
+        "note": "Please show parking and amenities.",
+        "agent": {
+          "id": "a_sarah_mitchell",
+          "name": "Sarah Mitchell",
+          "avatar_url": "https://cdn.geomenow.com/agents/sarah.jpg",
+          "title": "Verified Agent",
+          "rating": 4.8,
+          "review_count": 86,
+          "verified": true,
+          "online": true
+        },
+        "agent_notified": true,
+        "cancellation_policy": "Free cancellation up to 24 hours before the visit."
+      },
+      "image_url": "https://cdn.geomenow.com/properties/riverside/hero.jpg",
+      "status_label": "Pending"
+    }
+  ]
+}

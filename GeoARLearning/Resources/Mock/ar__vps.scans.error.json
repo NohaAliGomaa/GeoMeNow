@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "business_rule",
+    "message": "VPS scan failed. Move closer to buildings and try again."
+  },
+  "_http_status": 422
+}

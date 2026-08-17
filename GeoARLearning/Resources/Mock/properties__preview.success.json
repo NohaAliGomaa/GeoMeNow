@@ -1,0 +1,31 @@
+{
+  "_endpoint": "GET /properties/p_riverside_apartment/preview",
+  "_http_status": 200,
+  "data": {
+    "id": "p_riverside_apartment",
+    "title": "Riverside Apartment",
+    "address": "124 Water St, Downtown",
+    "price": {
+      "amount": 2400,
+      "currency": "USD",
+      "period": "month"
+    },
+    "beds": 2,
+    "baths": 1,
+    "sqft": 860,
+    "floor": 14,
+    "distance_m": 320.0,
+    "ai_match_percent": 92,
+    "thumbnail_url": "https://cdn.geomenow.com/properties/riverside/hero.jpg",
+    "ar_ready": true,
+    "verified": true,
+    "amenities": [
+      "gym",
+      "pool",
+      "pet_friendly",
+      "parking",
+      "high_speed_internet"
+    ],
+    "ai_summary": "Great fit! This apartment matches your preference for waterfront views and is within a 15-min commute to your saved workplace."
+  }
+}

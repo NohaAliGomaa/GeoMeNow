@@ -1,0 +1,5 @@
+{
+  "_endpoint": "GET /properties/{id}/nearby-pois",
+  "_http_status": 200,
+  "data": []
+}

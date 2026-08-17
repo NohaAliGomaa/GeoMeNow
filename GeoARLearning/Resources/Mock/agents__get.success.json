@@ -1,0 +1,27 @@
+{
+  "_endpoint": "GET /agents/a_james_hartwell",
+  "_http_status": 200,
+  "data": {
+    "id": "a_james_hartwell",
+    "name": "James Hartwell",
+    "avatar_url": "https://cdn.geomenow.com/agents/james.jpg",
+    "title": "Senior Listing Agent",
+    "rating": 4.9,
+    "review_count": 128,
+    "verified": true,
+    "online": true,
+    "bio": "Specializes in waterfront and marina district luxury listings.",
+    "phone": "+971-50-000-0000",
+    "email": "james.hartwell@geomenow.com",
+    "reviews": [
+      {
+        "id": "rev_1",
+        "author_name": "Noha Ali",
+        "rating": 5.0,
+        "body": "James made the Marina Tower viewing seamless.",
+        "created_at": "2026-06-01T12:00:00Z",
+        "agent_id": "a_james_hartwell"
+      }
+    ]
+  }
+}

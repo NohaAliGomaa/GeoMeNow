@@ -1,0 +1,7 @@
+{
+  "_endpoint": "GET /properties/match-count",
+  "_http_status": 200,
+  "data": {
+    "count": 142
+  }
+}

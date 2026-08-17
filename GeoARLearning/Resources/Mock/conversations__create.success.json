@@ -1,0 +1,30 @@
+{
+  "_endpoint": "POST /conversations",
+  "_http_status": 201,
+  "data": {
+    "id": "c_riverside",
+    "property": {
+      "id": "p_riverside_apartment",
+      "title": "Riverside Apartment",
+      "price_label": "$2,400/mo",
+      "thumbnail_url": "https://cdn.geomenow.com/properties/riverside/hero.jpg"
+    },
+    "agent": {
+      "id": "a_james_hartwell",
+      "name": "James Hartwell",
+      "avatar_url": "https://cdn.geomenow.com/agents/james.jpg",
+      "title": "Senior Listing Agent",
+      "rating": 4.9,
+      "review_count": 128,
+      "verified": true,
+      "online": true
+    },
+    "last_message": {
+      "preview": "AR tour package is ready whenever you are.",
+      "sent_at": "2026-08-07T13:40:00Z",
+      "unread_count": 1,
+      "read": false
+    },
+    "status_pill": "ar_tour_ready"
+  }
+}

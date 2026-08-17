@@ -1,0 +1,22 @@
+{
+  "_endpoint": "GET /properties/{id}/nearby-pois",
+  "_http_status": 200,
+  "data": [
+    {
+      "category": "dining",
+      "label": "8 places, < 5 min walk"
+    },
+    {
+      "category": "transit",
+      "label": "2 stations, 3 min walk"
+    },
+    {
+      "category": "groceries",
+      "label": "Whole Foods, 0.4 mi away"
+    },
+    {
+      "category": "parks",
+      "label": "Riverside Park, 0.2 mi away"
+    }
+  ]
+}

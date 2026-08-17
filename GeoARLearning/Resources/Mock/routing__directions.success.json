@@ -1,0 +1,31 @@
+{
+  "_endpoint": "POST /routing/directions",
+  "_http_status": 200,
+  "data": {
+    "distance_m": 320,
+    "duration_s": 420,
+    "polyline": "}_ulF~hvbM??iBuB??",
+    "mode": "walk",
+    "progress": {
+      "percent_complete": 38
+    },
+    "steps": [
+      {
+        "instruction": "Head north on Front St",
+        "distance_m": 90,
+        "maneuver": "straight"
+      },
+      {
+        "instruction": "Turn right onto Water St in 150 ft",
+        "distance_m": 46,
+        "maneuver": "turn-right"
+      },
+      {
+        "instruction": "Arrive at Riverside Apartment",
+        "distance_m": 0,
+        "maneuver": "arrive"
+      }
+    ],
+    "gps_accuracy_m": 3
+  }
+}

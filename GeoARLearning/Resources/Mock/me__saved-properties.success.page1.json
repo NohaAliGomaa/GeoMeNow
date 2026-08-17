@@ -1,0 +1,63 @@
+{
+  "_endpoint": "GET /me/saved-properties",
+  "_http_status": 200,
+  "data": [
+    {
+      "id": "p_riverside_apartment",
+      "title": "Riverside Apartment",
+      "address": "124 Water St, Downtown",
+      "lat": 29.582875,
+      "lng": 31.087646,
+      "distance_m": 210,
+      "price": {
+        "amount": 2400,
+        "currency": "USD",
+        "period": "month"
+      },
+      "beds": 2,
+      "baths": 1,
+      "sqft": 860,
+      "floor": 14,
+      "property_type": "apartment",
+      "badges": [
+        "ar_ready",
+        "verified"
+      ],
+      "ai_match_percent": 92,
+      "thumbnail_url": "https://cdn.geomenow.com/properties/riverside/hero.jpg",
+      "is_saved": true
+    },
+    {
+      "id": "p_marina_tower",
+      "title": "Marina Tower Penthouse",
+      "address": "450 Harbor Blvd, Dubai Marina",
+      "lat": 29.581938,
+      "lng": 31.083288,
+      "distance_m": 360,
+      "price": {
+        "amount": 2850000,
+        "currency": "AED"
+      },
+      "beds": 3,
+      "baths": 4,
+      "sqft": 1842,
+      "property_type": "penthouse",
+      "badges": [
+        "ar_ready",
+        "verified",
+        "new"
+      ],
+      "ai_match_percent": 94,
+      "thumbnail_url": "https://cdn.geomenow.com/properties/marina/hero.jpg",
+      "is_saved": true,
+      "viewed_in_ar": true,
+      "viewed_at": "2026-08-07T12:15:00Z"
+    }
+  ],
+  "meta": {
+    "next_cursor": "saved_p2",
+    "has_more": true,
+    "total": 12,
+    "limit": 2
+  }
+}

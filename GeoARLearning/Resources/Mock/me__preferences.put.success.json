@@ -1,0 +1,33 @@
+{
+  "_endpoint": "PUT /me/preferences",
+  "_http_status": 200,
+  "data": {
+    "transaction_modes": [
+      "buy",
+      "rent"
+    ],
+    "budget": {
+      "min": 0,
+      "max": 500000,
+      "currency": "USD",
+      "period": null
+    },
+    "preferred_areas": [
+      "Downtown",
+      "Midtown",
+      "JVC"
+    ],
+    "property_types": [
+      "apartment",
+      "townhouse",
+      "loft"
+    ],
+    "beds_min": 1,
+    "baths_min": 1,
+    "interests": [
+      "Family friendly",
+      "Investment",
+      "Modern living"
+    ]
+  }
+}

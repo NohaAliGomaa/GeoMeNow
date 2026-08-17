@@ -1,0 +1,13 @@
+{
+  "_endpoint": "GET /ai/geochat/summary",
+  "_http_status": 200,
+  "data": {
+    "status": "live",
+    "title": "GeoChat AI",
+    "teaser": "Ask anything about areas, budgets, and AR-ready homes near you.",
+    "actions": [
+      "market_trends",
+      "neighbourhood"
+    ]
+  }
+}

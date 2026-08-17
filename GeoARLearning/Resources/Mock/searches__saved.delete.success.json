@@ -1,0 +1,5 @@
+{
+  "_endpoint": "DELETE /searches/saved/{searchId}",
+  "_http_status": 204,
+  "data": null
+}

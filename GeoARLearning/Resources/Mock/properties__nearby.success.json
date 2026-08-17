@@ -1,0 +1,105 @@
+{
+  "_endpoint": "GET /properties/nearby",
+  "_http_status": 200,
+  "data": {
+    "properties": [
+      {
+        "id": "p_maple_street_condo",
+        "title": "Maple Street Condo",
+        "address": "45 Maple St",
+        "lat": 29.580116,
+        "lng": 31.090023,
+        "distance_m": 320,
+        "price": {
+          "amount": 2100,
+          "currency": "USD",
+          "period": "month"
+        },
+        "beds": 2,
+        "baths": 1,
+        "sqft": 780,
+        "property_type": "condo",
+        "badges": [
+          "ar_ready"
+        ],
+        "ai_match_percent": 86,
+        "thumbnail_url": "https://cdn.geomenow.com/properties/maple/hero.jpg",
+        "is_saved": false
+      },
+      {
+        "id": "p_garden_loft",
+        "title": "Garden Loft Space",
+        "address": "12 Garden Ct",
+        "lat": 29.578779,
+        "lng": 31.083072,
+        "distance_m": 450,
+        "price": {
+          "amount": 2750,
+          "currency": "USD",
+          "period": "month"
+        },
+        "beds": 2,
+        "baths": 2,
+        "sqft": 1020,
+        "property_type": "loft",
+        "badges": [
+          "new"
+        ],
+        "ai_match_percent": 81,
+        "thumbnail_url": "https://cdn.geomenow.com/properties/garden/hero.jpg",
+        "is_saved": false
+      },
+      {
+        "id": "p_riverside_apartment",
+        "title": "Riverside Apartment",
+        "address": "124 Water St, Downtown",
+        "lat": 29.582875,
+        "lng": 31.087646,
+        "distance_m": 210,
+        "price": {
+          "amount": 2400,
+          "currency": "USD",
+          "period": "month"
+        },
+        "beds": 2,
+        "baths": 1,
+        "sqft": 860,
+        "floor": 14,
+        "property_type": "apartment",
+        "badges": [
+          "ar_ready",
+          "verified"
+        ],
+        "ai_match_percent": 92,
+        "thumbnail_url": "https://cdn.geomenow.com/properties/riverside/hero.jpg",
+        "is_saved": true
+      }
+    ],
+    "map": {
+      "user": {
+        "lat": 40.7065,
+        "lng": -74.0095
+      },
+      "pins": [
+        {
+          "property_id": "p_maple_street_condo",
+          "lat": 29.580116,
+          "lng": 31.090023,
+          "distance_m": 320
+        },
+        {
+          "property_id": "p_garden_loft",
+          "lat": 29.578779,
+          "lng": 31.083072,
+          "distance_m": 450
+        },
+        {
+          "property_id": "p_riverside_apartment",
+          "lat": 29.582875,
+          "lng": 31.087646,
+          "distance_m": 210
+        }
+      ]
+    }
+  }
+}

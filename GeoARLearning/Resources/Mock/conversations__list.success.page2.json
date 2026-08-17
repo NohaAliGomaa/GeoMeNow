@@ -1,0 +1,37 @@
+{
+  "_endpoint": "GET /conversations?cursor=conv_p2",
+  "_http_status": 200,
+  "data": [
+    {
+      "id": "c_skyline",
+      "property": {
+        "id": "p_skyline_one",
+        "title": "Skyline One",
+        "price_label": "$3.1M",
+        "thumbnail_url": "https://cdn.geomenow.com/properties/skyline/hero.jpg"
+      },
+      "agent": {
+        "id": "a_daniel_park",
+        "name": "Daniel Park",
+        "avatar_url": "https://cdn.geomenow.com/agents/sarah.jpg",
+        "title": "Verified Agent",
+        "rating": 4.8,
+        "review_count": 86,
+        "verified": true,
+        "online": true
+      },
+      "last_message": {
+        "preview": "Offer docs sent — let me know if you have questions.",
+        "sent_at": "2026-08-06T19:05:00Z",
+        "unread_count": 0,
+        "read": true
+      },
+      "status_pill": "offer_pending"
+    }
+  ],
+  "meta": {
+    "next_cursor": null,
+    "has_more": false,
+    "limit": 2
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "validation_error",
+    "message": "budget.max must be greater than budget.min."
+  },
+  "_http_status": 400
+}

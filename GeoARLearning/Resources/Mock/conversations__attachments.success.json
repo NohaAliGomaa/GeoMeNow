@@ -1,0 +1,10 @@
+{
+  "_endpoint": "POST /conversations/{id}/attachments",
+  "_http_status": 201,
+  "data": {
+    "attachment_id": "att_2",
+    "url": "https://cdn.geomenow.com/files/upload.pdf",
+    "name": "notes.pdf",
+    "size_bytes": 12000
+  }
+}

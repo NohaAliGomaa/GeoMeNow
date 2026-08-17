@@ -1,0 +1,42 @@
+{
+  "_endpoint": "POST /viewings",
+  "_http_status": 201,
+  "data": {
+    "id": "v_marina_001",
+    "property_id": "p_marina_tower",
+    "property": {
+      "id": "p_marina_tower",
+      "title": "Marina Tower",
+      "address": "450 Harbor Blvd, Dubai Marina",
+      "price": {
+        "amount": 2850000,
+        "currency": "AED"
+      },
+      "beds": 3,
+      "baths": 4,
+      "sqft": 1842,
+      "thumbnail_url": "https://cdn.geomenow.com/properties/marina/hero.jpg",
+      "badges": [
+        "verified",
+        "ar_ready"
+      ]
+    },
+    "slot_start": "2026-07-22T10:00:00+04:00",
+    "duration_minutes": 45,
+    "type": "in_person",
+    "status": "requested",
+    "note": "Please show parking and amenities.",
+    "agent": {
+      "id": "a_james_hartwell",
+      "name": "James Hartwell",
+      "avatar_url": "https://cdn.geomenow.com/agents/james.jpg",
+      "title": "Senior Listing Agent",
+      "rating": 4.9,
+      "review_count": 128,
+      "verified": true,
+      "online": true
+    },
+    "agent_notified": true,
+    "cancellation_policy": "Free cancellation up to 24 hours before the visit."
+  }
+}

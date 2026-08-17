@@ -1,0 +1,9 @@
+{
+  "_endpoint": "GET /ar/properties",
+  "_http_status": 200,
+  "data": {
+    "detected_count": 0,
+    "radius_m": 500,
+    "overlays": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "_endpoint": "POST /properties/{id}/share-link",
+  "_http_status": 200,
+  "data": {
+    "url": "https://geomenow.app/p/riverside-apartment"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "_endpoint": "POST /viewings/{id}/cancel",
+  "_http_status": 200,
+  "data": {
+    "status": "cancelled"
+  }
+}

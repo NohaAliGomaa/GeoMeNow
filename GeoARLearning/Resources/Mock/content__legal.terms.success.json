@@ -1,0 +1,9 @@
+{
+  "_endpoint": "GET /content/legal/terms",
+  "_http_status": 200,
+  "data": {
+    "title": "Terms of Service",
+    "html": "<h1>Terms</h1><p>By using GeoMeNow you agree to these terms…</p>",
+    "doc": "terms"
+  }
+}

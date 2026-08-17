@@ -1,0 +1,10 @@
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Passwords do not match.",
+    "details": {
+      "confirm_password": "Passwords do not match."
+    }
+  },
+  "_http_status": 400
+}

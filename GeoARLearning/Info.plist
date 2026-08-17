@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDisplayName</key><string>GeoMeNow</string>
+<key>NSCameraUsageDescription</key><string>GeoMeNow uses the camera for augmented reality property navigation.</string>
+<key>NSLocationWhenInUseUsageDescription</key><string>GeoMeNow uses your location for nearby properties, navigation, and AR.</string>
+<key>NSLocationAlwaysAndWhenInUseUsageDescription</key><string>GeoMeNow uses your location to keep navigation accurate.</string>
+</dict></plist>

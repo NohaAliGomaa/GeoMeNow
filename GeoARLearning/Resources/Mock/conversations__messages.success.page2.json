@@ -1,0 +1,41 @@
+{
+  "_endpoint": "GET /conversations/c_lumina/messages?cursor=msg_p2",
+  "_http_status": 200,
+  "data": [
+    {
+      "id": "msg_4",
+      "conversation_id": "c_lumina",
+      "sender": "agent",
+      "type": "file",
+      "attachment": {
+        "id": "att_1",
+        "name": "Lumina_FloorPlan.pdf",
+        "size_bytes": 245000,
+        "url": "https://cdn.geomenow.com/files/Lumina_FloorPlan.pdf",
+        "mime_type": "application/pdf"
+      },
+      "created_at": "2026-08-07T10:43:00Z"
+    },
+    {
+      "id": "msg_5",
+      "conversation_id": "c_lumina",
+      "sender": "system",
+      "type": "banner",
+      "text": "Viewing confirmed for Tue, Jul 22 · 10:00 AM",
+      "created_at": "2026-08-07T10:44:00Z"
+    },
+    {
+      "id": "msg_6",
+      "conversation_id": "c_lumina",
+      "sender": "agent",
+      "type": "text",
+      "text": "I've confirmed your viewing for tomorrow 👍",
+      "created_at": "2026-08-07T14:58:00Z"
+    }
+  ],
+  "meta": {
+    "next_cursor": null,
+    "has_more": false,
+    "limit": 3
+  }
+}

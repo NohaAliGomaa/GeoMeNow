@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "not_found",
+    "message": "Conversation not found."
+  },
+  "_http_status": 404
+}

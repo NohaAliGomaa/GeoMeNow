@@ -1,0 +1,12 @@
+{
+  "_endpoint": "POST /ai/suggestions/viewing-notes",
+  "_http_status": 200,
+  "data": {
+    "suggestion_text": "Based on your history, ask about parking availability and proximity to Dubai Marina Walk.",
+    "highlight_terms": [
+      "parking availability",
+      "Dubai Marina Walk"
+    ],
+    "personalized": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "_endpoint": "GET /searches/saved",
+  "_http_status": 200,
+  "data": [
+    {
+      "id": "s_saved_1",
+      "name": "Marina under 3k",
+      "filters": {
+        "query": "Marina",
+        "price_max": 3000,
+        "mode": "rent"
+      },
+      "created_at": "2026-07-01T12:00:00Z"
+    },
+    {
+      "id": "s_saved_2",
+      "name": "Downtown 2 beds",
+      "filters": {
+        "area": "Downtown",
+        "beds_min": 2
+      },
+      "created_at": "2026-07-10T12:00:00Z"
+    },
+    {
+      "id": "s_saved_3",
+      "name": "Near work",
+      "filters": {
+        "query": "Financial District"
+      },
+      "created_at": "2026-07-18T12:00:00Z"
+    }
+  ],
+  "meta": {
+    "total": 3
+  }
+}

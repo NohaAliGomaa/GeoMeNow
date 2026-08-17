@@ -1,0 +1,27 @@
+{
+  "_endpoint": "GET /me/history?cursor=hist_cursor_page2",
+  "_http_status": 200,
+  "data": [
+    {
+      "property_id": "p_urban_loft",
+      "title": "Urban Loft Space",
+      "price": {
+        "amount": 3200,
+        "currency": "USD",
+        "period": "month"
+      },
+      "thumbnail_url": "https://cdn.geomenow.com/properties/loft/hero.jpg",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 980,
+      "viewed_in_ar": false,
+      "viewed_at": "2026-08-06T18:20:00Z"
+    }
+  ],
+  "meta": {
+    "next_cursor": null,
+    "has_more": false,
+    "total": 3,
+    "limit": 2
+  }
+}

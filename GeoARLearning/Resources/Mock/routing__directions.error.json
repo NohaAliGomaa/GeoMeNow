@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "route_not_found",
+    "message": "No walking route found to this property."
+  },
+  "_http_status": 422
+}

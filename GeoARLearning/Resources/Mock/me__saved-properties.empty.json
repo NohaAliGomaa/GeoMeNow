@@ -1,0 +1,10 @@
+{
+  "_endpoint": "GET /me/saved-properties",
+  "_http_status": 200,
+  "data": [],
+  "meta": {
+    "next_cursor": null,
+    "has_more": false,
+    "total": 0
+  }
+}

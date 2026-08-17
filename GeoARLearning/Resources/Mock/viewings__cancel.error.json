@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "cancellation_window_passed",
+    "message": "Free cancellation is only available up to 24 hours before the visit."
+  },
+  "_http_status": 422
+}

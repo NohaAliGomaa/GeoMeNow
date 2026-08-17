@@ -1,0 +1,42 @@
+{
+  "_endpoint": "GET /ai/geochat/sessions/{id}/messages",
+  "_http_status": 200,
+  "data": [
+    {
+      "id": "aim_sys",
+      "sender": "assistant",
+      "text": "Hi Alex — I'm GeoChat. Tell me what you're looking for and I'll match listings to your lifestyle.",
+      "created_at": "2026-08-07T10:41:00Z",
+      "links": []
+    },
+    {
+      "id": "aim_u1",
+      "sender": "user",
+      "text": "I'm looking for a modern penthouse in downtown with a skyline view. Budget around $3.5M.",
+      "created_at": "2026-08-07T10:42:00Z",
+      "links": []
+    },
+    {
+      "id": "aim_a1",
+      "sender": "assistant",
+      "text": "I found several exceptional penthouses downtown within your budget. You can launch AR View to see them in context.",
+      "created_at": "2026-08-07T10:43:00Z",
+      "links": [
+        {
+          "type": "listings",
+          "label": "exceptional penthouses",
+          "target_id": null
+        },
+        {
+          "type": "launch_ar",
+          "label": "launch AR View",
+          "target_id": null
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "next_cursor": null,
+    "has_more": false
+  }
+}

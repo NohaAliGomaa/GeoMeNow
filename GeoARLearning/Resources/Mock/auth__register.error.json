@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "email_already_exists",
+    "message": "An account with this email already exists."
+  },
+  "_http_status": 409
+}
